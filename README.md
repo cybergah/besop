@@ -164,6 +164,10 @@ Arayüz ve çeviriler tek kaynaktan gelir. Bir dili düzeltmek için
 Kurmancî ve Soranî çevirileri gözden geçirilmeye açıktır. Düzeltmen varsa
 `Strings.kt` içinde tek satır değişiyor — issue aç ya da PR gönder.
 
+## 💬 Topluluk
+
+Soru, fikir ya da katkı için **[Cybergah Lab](https://t.me/cybergahlab)** Telegram grubuna gel: OSINT, siber güvenlik, gizlilik ve kendi bilgisayarında çalışan yapay zekâ üzerine konuşan Türkçe bir topluluk. Kürtçe bölümü de var.
+
 ## Lisans
 
 [MIT](LICENSE)
