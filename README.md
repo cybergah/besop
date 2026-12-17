@@ -14,6 +14,7 @@ Kurmancî · کوردیی ناوەندی · العربية · Türkçe · Englis
 
 [![Build](https://github.com/cybergah/besop/actions/workflows/release.yml/badge.svg)](https://github.com/cybergah/besop/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Telegram: Cybergah Lab](https://img.shields.io/badge/Telegram-Cybergah%20Lab-26A5E4?logo=telegram&logoColor=white)](https://t.me/cybergahlab)
 
 </div>
 
