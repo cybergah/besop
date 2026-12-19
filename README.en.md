@@ -88,7 +88,7 @@ encryption followed by destroying the key.
 
 ## Install
 
-See the [Releases](https://github.com/cybergah8-lang/besop/releases/latest) page for ready-made builds.
+See the [Releases](https://github.com/cybergah/besop/releases/latest) page for ready-made builds.
 
 | Platform | File |
 |---|---|
