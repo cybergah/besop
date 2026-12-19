@@ -1,5 +1,11 @@
 # Değişiklik günlüğü
 
+## 1.3.1 — 2026-12-19
+
+- İlk yayımlanan sürüm dosyaları (Android APK, Windows, macOS): 1.3 ile aynı
+  uygulama. Android APK proje anahtarıyla imzalı; sonraki güncellemeler
+  bunun üstüne kurulur.
+
 ## 1.3 — 2026-08-28
 
 - Aydınlık / karanlık / sistem teması seçilebiliyor, seçim kalıcı saklanıyor

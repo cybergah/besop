@@ -35,7 +35,7 @@ compose.desktop {
             targetFormats(TargetFormat.Msi, TargetFormat.Exe, TargetFormat.Dmg, TargetFormat.Deb)
 
             packageName = "Besop"
-            packageVersion = "1.3.0"
+            packageVersion = "1.3.1"
             description = "Bêşop - iz birakmadan siler / Secure Erase"
             vendor = "CyberGah"
 

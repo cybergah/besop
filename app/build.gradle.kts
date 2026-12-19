@@ -21,8 +21,8 @@ android {
         applicationId = "com.cybergah.securewipe"
         minSdk = 26
         targetSdk = 34
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.3.1"
         resourceConfigurations += listOf("kmr", "ckb", "ar", "tr", "en")
     }
 
